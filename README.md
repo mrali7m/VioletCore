@@ -33,7 +33,7 @@ Plus: single portable exe, tray icon, start with Windows, keyboard shortcuts (Ct
 
 ## Install
 
-1. Download `VioletCore.exe` from [Releases](https://github.com/mrali7m/VioletCore/releases/latest).
+1. Download `VioletCore.exe` (about 72 MB) from [Releases](https://github.com/mrali7m/VioletCore/releases/latest).
 2. Run it and accept the admin prompt. Windows SmartScreen may warn because the exe isn't code-signed: click **More info → Run anyway**.
 3. Language and colour can be changed from the ⚙ Settings button.
 
