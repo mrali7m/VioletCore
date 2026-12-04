@@ -21,7 +21,8 @@ Live monitoring, one-click Game Boost, per-app priority, network tools, a securi
 | **Running apps** | Every app grouped with its real icon: CPU, RAM, GPU, disk and network per app. Change priority, end apps, and manage startup apps. |
 | **Game Mode** | One-click **BOOST**: high game priority, High-performance power plan, frees RAM, calms background apps, 0.5 ms timer, Windows Game Mode, and closes the apps you choose. Everything is restored when you stop. FPS counter, in-game overlay, auto-boost, **per-game profiles** and a **session report** (average FPS, 1% low, peak temperature). |
 | **Priorities** | Give one app the CPU, disk and network priority. Presets for games, file transfers and downloads. |
-| **Network & Ping** | Live ping to your router, DNS servers and your game server. Find the fastest DNS and switch with one click. |
+| **Graphics card** | NVIDIA tuning for games: three ready levels (quality, balanced, performance) or manual sliders for core clock, memory clock and power limit. Live clocks, power and VRAM. Optional auto-apply with Game Mode, a 15-second "keep these settings?" safety timer, and automatic restore to factory settings after a crash or restart. |
+| **Network & Ping** | **Internet speed test** (download, upload, ping, jitter, with a history of your last tests). Live ping to your router, DNS servers and your game server. Find the fastest DNS and switch with one click. |
 | **Security** | Windows Defender control plus a smart scan for suspicious programs, hidden startup commands and network connections. Optional VirusTotal hash lookup. |
 | **Windows Tweaks** | Turn off ads, tracking, Bing in Start, Widgets news and Copilot. Remove apps that came with Windows. Every switch can be turned back. |
 | **PC cleaner** | Temp files, browser caches, Windows Update leftovers, crash reports, shader cache and Recycle Bin, plus a **disk space analyzer**. Shows the size before anything is deleted. |
